@@ -1,0 +1,1 @@
+Offline AppCache added. IMPORTANT: f.ttf is required by the 14.05 exploit but was not present in the uploaded ZIP. Add the exact f.ttf from the original 14.05 host before testing offline cache.
